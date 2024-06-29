@@ -1,0 +1,11 @@
+<html>
+<body>
+<h2>Welcome to</h2> <h1>the LPA-Files WiKi</h1>
+[WiKi]!
+__<pre>https://copilot.microsoft.com/</pre>__
+https://copilot.microsoft.com/<script>noscript</script>
+<iframe src="https://copilot.microsoft.com/">no iframes</iframe>
+<pre><code><iframe src="https://copilot.microsoft.com/">no iframes</iframe>
+</code></pre>
+</body>
+</html>
